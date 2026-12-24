@@ -133,7 +133,7 @@
     if (t) t.insertAdjacentElement('afterend', note('Это демо: заказ никуда не отправлен, звонка не будет. Хотите такой магазин? Напишите: ' + TEL
       + '.<br><a href="/magazin-1/account/">Посмотреть личный кабинет</a>'));
   }
-  [].forEach.call(document.querySelectorAll('.req-done,.rv-done'), function (x) { x.appendChild(note('Это демо: ничего никуда не отправлено. Хотите такой магазин? Напишите: ' + TEL)); });
+  [].forEach.call(document.querySelectorAll('.req-done,.rv-done'), function (x) { x.innerHTML = '<b>Готово.</b> В рабочем магазине это сразу придёт менеджеру в Telegram.'; x.appendChild(note('Это демо: ничего никуда не отправлено. Хотите такой магазин? Напишите: ' + TEL)); });
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="/auth/yandex"]');

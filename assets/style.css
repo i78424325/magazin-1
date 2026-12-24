@@ -452,3 +452,5 @@ body.fopen{overflow:hidden}
 .jn b{display:block;font-size:21px;line-height:1.25}.jn span{opacity:.86}.jn .btn{background:#fff;color:#B8101F}
 @media (max-width:599px){.cn a+span{display:none}.cn .wrap{justify-content:space-between}}
 @media (min-width:900px) and (max-width:1199px){.phone-top{display:none}}
+@media (min-width:900px) and (max-width:960px){.top a.ibtn[href$="/kontakty/"]{display:none}}
+@media (max-width:599px){.used-box,.u-list{grid-template-columns:minmax(0,1fr)}.u-list a,.u-list a>*{min-width:0}body{overflow-x:clip}}
